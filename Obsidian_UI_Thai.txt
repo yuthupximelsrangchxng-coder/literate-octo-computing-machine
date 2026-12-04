@@ -2,7 +2,7 @@
 local CorrectKey = "DRAGON56"
 
 -- วางลิงก์ raw ของภาพ dragon_key_bg.png ตรงนี้
-local BackgroundURL = "https://raw.githubusercontent.com/yuthupximelsrangchxng-coder/effective-train/refs/heads/main/dragon_key_bg.png"
+local BackgroundURL = "https://raw.githubusercontent.com/yuthupximelsrangchxng-coder/probable-octo-telegram/refs/heads/main/f0b59e51474e19b5d8a8c40da11f0f41d2856d6c23d89cf65048ac880c6aecde.png"
 
 -- แจ้งเตือนของ Roblox ใช้แสดง error
 local function Notify(text)
